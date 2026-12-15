@@ -12,7 +12,8 @@ int f(int n) throws MyError
     if (n < 0) throw MyError.Negative
 
     return n;
-}
 /*CHECK:
-unexpected 'return', expected ';'
+    ^^^^^^ unexpected token
+    ^^^^^^ unexpected identifier, expected ';'
 */
+}
